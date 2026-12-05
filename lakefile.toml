@@ -1,0 +1,11 @@
+name = "arendt-factual-truth"
+version = "0.1.0"
+defaultTargets = ["Arendt"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+pp.unicode.fun = true
+
+[[lean_lib]]
+name = "Arendt"
